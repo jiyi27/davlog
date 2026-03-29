@@ -20,8 +20,8 @@ classifiers = [
 dependencies = []
 
 [project.urls]
-Homepage = "https://github.com/david/davlog"
-Repository = "https://github.com/david/davlog"
+Homepage = "https://github.com/jiyi27/davlog"
+Repository = "https://github.com/jiyi27/davlog"
 
 [build-system]
 requires = ["hatchling"]
